@@ -7,25 +7,25 @@
 <!--line break-->
 
 <h1 align="left"> 
-  <strong>I'm jcode.</strong> 😵‍💫
+  <strong>I'm Jcode 😵‍💫</strong>
 </h1>
 
-<h2 align="left">
-  Student Python Software Developer
-</h2>
+<h3 align="left">
+  Computer Science Student | Python Developer
+</h3>
 
 
 <table>
 <tr>
 <td width="60%" valign="top">
 
-🔭 $ &nbsp;<strong>I'm looking for help with</strong> → Cybersecurity Fundamentals and System Administration<br>
+✍️ $ &nbsp;<strong>Currently exploring</strong> → python development, linux, system administration, cybersecurity<br>
 
-✍️ $ &nbsp;<strong>I'm currently learning</strong> → Python, Linux, System Administration, Cybersecurity Fundamentals<br>
+📫 $ &nbsp;<strong>Reach me</strong> → <a href="mailto:nevada1221@duck.com">
+    <img src="https://img.shields.io/badge/Email-nevada1221@duck.com-black?style=flat-square&logo=protonmail&logoColor=white" alt="Email">
+  </a>
 
-📫 $ &nbsp;<strong>Reach me</strong> → <a href="mailto:nevada1221@duck.com">Click</a><br>
-
-⚡ $ &nbsp;<strong>Facts about me</strong> → Lazy · Silent · Overthinker
+⚡ $ &nbsp;<strong>Facts about me</strong> → reliable · silent · always learning
 
 <!--line break-->
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"> 
@@ -33,21 +33,23 @@
 
 <div align="left">
   
-👨‍💻 $ **`LANGUAGES & DB`**&nbsp;
-→ ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+👨‍💻 $ **`TECH STACK`**&nbsp;
 
-👨‍💻 $ **`DEVELOPMENT ENVIRONMENTS`**&nbsp;
-→ ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![HTML/CSS](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)![](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+
 </div>
 
 </td>
 <td width="50%" valign="top" align="center">
 
-<img src="https://raw.githubusercontent.com/isqra/isqra/main/assets/stay%20paranoid.webp" width="400" alt="paranoia"/>
-<img src="https://raw.githubusercontent.com/isqra/isqra/main/assets/asset3.webp" width="400" alt="paranoia"/>
+<img src="https://raw.githubusercontent.com/isqra/isqra/main/assets/stay%20paranoid.webp" width="300" alt="paranoia"/>
+<img src="https://raw.githubusercontent.com/isqra/isqra/main/assets/asset3.webp" width="300" alt="paranoia"/>
 
 </td>
 </tr>
