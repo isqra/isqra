@@ -1,9 +1,9 @@
 <h3 align="center">
-  <img src="https://media2.giphy.com/media/v1.Y2lkPTc5MGI3NjExamJhODN6dXpmaGd4OTk2cG9kdHRxdTNscDltOGNwZjBiamE2djUzMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9cw/H6E7CjSrSVWhgEV7E8/giphy.gif" width="333" alt="Hello, Friend.">
+  <img src="https://raw.githubusercontent.com/isqra/isqra/main/assets/hello-friend.gif" width="333" alt="Hello, Friend.">
 </h3>
 
 <!--line break-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"> 
+<img src="https://raw.githubusercontent.com/isqra/isqra/main/assets/divider.gif"> 
 <!--line break-->
 
 <h1 align="left"> 
@@ -28,7 +28,7 @@
 ⚡ $ &nbsp;<strong>Facts about me</strong> → reliable · silent · always learning
 
 <!--line break-->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif"> 
+<img src="https://raw.githubusercontent.com/isqra/isqra/main/assets/divider.gif"> 
 <!--line break-->
 
 <div align="left">
@@ -36,6 +36,9 @@
 👨‍💻 $ **`TECH STACK`**&nbsp;
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![SQLAlchemy](https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
